@@ -8,7 +8,7 @@ The name of the qa script in the style of snake_case.
 
 the qa script name is formed by the formula:
 
-          project-task_number-brief description.md
+          project-task_number-brief-description.md
 
 Example: 
 
